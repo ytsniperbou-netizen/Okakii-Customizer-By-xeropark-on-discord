@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "lpxenotestgod",
+  "version": "5.3",
+  "description": "Restyle okakii.lol on your own screen.",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.okakii.lol/*"
+      ],
+      "js": [
+        "theme.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "permissions": [
+    "storage",
+    "unlimitedStorage"
+  ]
+}
