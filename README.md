@@ -16,7 +16,7 @@ Nothing changes for anyone else, and nothing is sent to a server.
 - **Effects:** snow, rain, stars, bubbles, confetti, mouse trails, custom cursors.
 - **Pick:** click any part of the page and restyle just that part.
 - **Themes:** presets, random theme, saved themes, share codes, custom CSS.
-- **Drops:** a ding and pop-up when new item links appear on a watched page.
+- **Drops:** a ding and pop-up when new item links appear on a watched page. (MAY NOT WORK)
 - **Menu:** restyle the customizer itself.
 - Separate settings for the whole site, admin pages and trading pages.
 - Troubleshooting switches, undo, **Alt+O** (theme on/off), **Alt+H** (hide the button).
@@ -37,7 +37,7 @@ Big pictures and videos are served from short blob addresses instead of pasted i
 ## Known limits
 
 - Built without access to the live site, so some page parts may need **Pick** or the **Show what is being changed** outline in **Shapes**.
-- The **Drops** watcher only works while the page is open in a tab. By default it counts links containing "catalog"; change that in the Drops tab.
+- The **Drops** watcher only works while the page is open in a tab. By default it counts links containing "catalog"; change that in the Drops tab. (MAY NOT WORK)
 
 ## License
 
